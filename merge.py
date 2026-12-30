@@ -9,7 +9,7 @@ def merge(left,right):
     i,j= 0,0
     result = []
     while i < len(left) and j < len(right):
-        if i < left[i] :
+        if  left[i] < right[j] :
             result.append(left[i])
             i+=1
         else:
@@ -19,7 +19,7 @@ def merge(left,right):
         result.append(left[i])
         i+=1
     while j < len(right):
-        result.append(right)
+        result.append(right[j])
         j+=1
     return result
 arr = [23,45,67,78,98,65,45,46]
